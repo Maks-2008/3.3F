@@ -1,0 +1,5 @@
+﻿  lab 3.3F.cpp
+C:\Users\LOQ\Desktop\ооп\lab 3.3F\lab 3.3F.cpp(157,22): warning C4244: 'initializing': conversion from 'double' to 'unsigned short', possible loss of data
+C:\Users\LOQ\Desktop\ооп\lab 3.3F\lab 3.3F.cpp(170,22): warning C4244: 'initializing': conversion from 'double' to 'unsigned short', possible loss of data
+C:\Users\LOQ\Desktop\ооп\lab 3.3F\lab 3.3F.cpp(183,22): warning C4244: 'initializing': conversion from 'double' to 'unsigned short', possible loss of data
+  lab 3.3F.vcxproj -> C:\Users\LOQ\Desktop\ооп\lab 3.3F\x64\Debug\lab 3.3F.exe
